@@ -1,0 +1,46 @@
+{
+  "name": "my module",
+  type: "module",
+  functions: [
+    {
+      type: "function",
+      name: "function name",
+      input: [
+        {
+          type: "bool",
+          name: "input 1",
+        }
+      ],
+      output: [
+        {
+          type: "bool",
+          name: "output",
+        }
+      ],
+      instructions: [
+        {
+          type: "block",
+          variables: [
+            {
+              type: "bool",
+              init: 0,
+              name: "some variable"
+            }
+          ],
+          instructions: [
+            {
+              type: "assignment",
+              receiver: "some variable",
+              expression: {
+                type: "expression",
+                expression_type: "const",
+                value: 1,
+                as_type: "bool"
+              },
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
